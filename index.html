@@ -1,0 +1,208 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PAWHAUS — Premium Pet Food & Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#07332f;--coral:#ff6b4a;--butter:#ffc94d;--cream:#fff6e9;--pink:#ffd9d2;--mint:#bfe8d8;--ink:#12302b;color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}html,body{overflow-x:clip}body{font-family:Nunito,sans-serif;background:var(--cream);color:var(--ink)}
+h1,h2,h3{font-family:Fredoka,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;border:0}
+.wrap{width:min(1180px,92%);margin:auto}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(1120px,94%);background:var(--teal);color:#fff;border-radius:999px;padding:10px 12px 10px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 18px 40px rgba(7,51,47,.28)}
+.logo{font-family:Fredoka;font-size:26px;font-weight:700}.logo span{color:var(--butter)}
+.links{display:flex;gap:22px;font-weight:800;font-size:15px}.links a{padding:10px 2px}.links a:hover{color:var(--butter)}
+.bag{background:var(--coral);color:#fff;border-radius:999px;padding:12px 20px;font-weight:900;min-height:44px}.bag b{background:#fff;color:var(--coral);border-radius:50%;padding:1px 8px;margin-left:6px}
+.hero{position:relative;padding:128px 0 0;text-align:center;background:radial-gradient(circle at 15% 20%,var(--mint) 0 90px,transparent 91px),radial-gradient(circle at 88% 30%,var(--pink) 0 110px,transparent 111px),var(--cream);overflow:hidden}
+.kicker{display:inline-block;background:#fff;border:2px solid var(--teal);border-radius:999px;padding:8px 18px;font-weight:900;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(56px,11vw,138px);line-height:.9;font-weight:700;color:var(--teal);margin-top:18px;position:relative;z-index:2}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:3px var(--coral)}
+.hero h1 .hl{background:var(--butter);border-radius:18px;padding:0 16px;display:inline-block;transform:rotate(-2deg)}
+.arch-zone{position:relative;width:min(520px,86vw);margin:-24px auto 0;z-index:1}
+.arch{border-radius:999px 999px 28px 28px;overflow:hidden;border:8px solid #fff;box-shadow:0 30px 60px rgba(7,51,47,.25);aspect-ratio:4/4.4;background:var(--pink)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block;transition:opacity .35s}
+.badge{position:absolute;background:#fff;border-radius:20px;padding:12px 16px;font-weight:900;box-shadow:0 14px 30px rgba(0,0,0,.15);text-align:left;z-index:3}
+.badge small{display:block;color:#6b7f7a;font-weight:800}
+.b1{left:-150px;top:22%;transform:rotate(-6deg);animation:bob 3s ease-in-out infinite}
+.b2{right:-150px;top:48%;transform:rotate(5deg);animation:bob 3.6s .4s ease-in-out infinite}
+.b2 .stars{color:var(--coral);letter-spacing:2px}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.ball{position:absolute;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.6),var(--coral) 48%);left:6%;bottom:110px;animation:bounce 1.6s cubic-bezier(.28,.84,.42,1) infinite;box-shadow:inset -8px -8px 0 rgba(0,0,0,.12)}
+@keyframes bounce{0%,100%{transform:translateY(0) scale(1,1)}30%{transform:translateY(-90px)}55%{transform:translateY(0) scale(1.15,.82)}70%{transform:translateY(-28px)}}
+.hero-cta{position:relative;z-index:3;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:-34px 0 0;padding-bottom:56px}
+.btn{background:var(--teal);color:#fff;padding:17px 32px;border-radius:999px;font-weight:900;font-size:17px;box-shadow:0 6px 0 var(--coral);transition:.2s;min-height:52px;display:inline-flex;align-items:center}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn.alt{background:#fff;color:var(--teal);box-shadow:0 6px 0 var(--butter);border:2px solid var(--teal)}
+.paws{position:absolute;inset:0;pointer-events:none;z-index:0}
+.paw{position:absolute;font-size:30px;opacity:0;animation:step 7s linear infinite}
+@keyframes step{0%{opacity:0;transform:rotate(var(--r)) scale(.6)}8%{opacity:.5;transform:rotate(var(--r)) scale(1)}55%{opacity:.5}70%,100%{opacity:0}}
+.mqwrap{overflow:hidden;padding:14px 0}.marquee{background:var(--coral);color:#fff;transform:rotate(-1.6deg);width:104%;margin-left:-2%;padding:14px 0;overflow:hidden;font-family:Fredoka;font-weight:600;font-size:20px;white-space:nowrap}
+.marquee div{display:inline-block;animation:scroll 22s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:90px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 44px}
+.sec-head h2{font-size:clamp(36px,5.5vw,58px);line-height:1.02;color:var(--teal)}
+.sec-head p{margin-top:12px;font-size:18px;color:#4c655f;font-weight:700}
+.switch{display:flex;justify-content:center;background:#fff;border:3px solid var(--teal);border-radius:999px;padding:6px;width:fit-content;margin:0 auto 50px;max-width:94vw;flex-wrap:wrap}
+.switch button{padding:14px 34px;border-radius:999px;font-weight:900;font-size:18px;background:transparent;min-height:52px;transition:.25s;color:var(--teal)}
+.switch button.on{background:var(--teal);color:var(--butter);transform:scale(1.04)}
+.prod{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:70px}
+.prod:nth-child(even) .p-img{order:2;transform:rotate(2.5deg)}
+.prod:nth-child(odd) .p-img{transform:rotate(-2.5deg)}
+.p-img{border-radius:36px;overflow:hidden;position:relative;box-shadow:0 24px 50px rgba(7,51,47,.2);transition:transform .4s}
+.p-img:hover{transform:rotate(0) scale(1.02)}
+.p-img img{width:100%;height:380px;object-fit:cover;display:block}
+.tag{position:absolute;top:18px;left:18px;background:var(--butter);font-weight:900;padding:8px 16px;border-radius:999px;transform:rotate(-4deg);z-index:2}
+.p-txt .num{font-family:Fredoka;font-size:64px;color:transparent;-webkit-text-stroke:2px var(--coral);line-height:1}
+.p-txt h3{font-size:38px;color:var(--teal);margin:6px 0 10px}
+.p-txt p{font-size:17px;line-height:1.65;color:#4c655f;font-weight:600}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.chips span{background:var(--mint);padding:8px 14px;border-radius:999px;font-weight:900;font-size:14px}
+.price-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.price{font-family:Fredoka;font-size:34px;color:var(--coral)}.price s{font-size:20px;color:#93a69f}
+.add{background:var(--coral);color:#fff;padding:15px 28px;border-radius:999px;font-weight:900;min-height:50px;box-shadow:0 5px 0 var(--teal);transition:.2s}
+.add:hover{transform:translateY(-2px)}
+.calc{background:var(--teal);color:#fff;border-radius:60px 60px 60px 8px;padding:60px;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;position:relative;overflow:hidden}
+.calc h2{font-size:clamp(34px,4.5vw,50px);line-height:1.05}.calc h2 span{color:var(--butter)}
+.calc p{margin-top:14px;color:#cfe6df;font-weight:700;line-height:1.6}
+.calc label{font-weight:900;display:block;margin:26px 0 10px}
+input[type=range]{width:100%;accent-color:var(--butter);height:36px}
+.calc .switch{margin:0;background:transparent;border-color:#fff}
+.calc .switch button{color:#fff;padding:12px 20px;font-size:15px}
+.calc .switch button.on{color:var(--butter)}
+.result{background:#fff;color:var(--teal);border-radius:28px;padding:34px;text-align:center;transform:rotate(2deg);align-self:center}
+.result .big{font-family:Fredoka;font-size:72px;color:var(--coral);line-height:1}
+.result p{color:#4c655f}
+.bubbles{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.bubble{background:#fff;border-radius:32px;padding:32px;position:relative;box-shadow:0 16px 36px rgba(7,51,47,.1)}
+.bubble:nth-child(1){transform:rotate(-2deg)}.bubble:nth-child(2){transform:rotate(1.5deg) translateY(18px);background:var(--butter)}.bubble:nth-child(3){transform:rotate(-1deg)}
+.bubble .stars{color:var(--coral);font-size:20px;letter-spacing:3px}
+.bubble p{font-size:17px;line-height:1.6;font-weight:700;margin:12px 0}
+.bubble small{display:block;color:#7a918a;font-weight:800}
+.faq{max-width:760px;margin:auto}
+details{background:#fff;border:2px solid var(--teal);border-radius:22px;padding:6px 24px;margin-bottom:14px}
+summary{font-family:Fredoka;font-size:20px;color:var(--teal);padding:16px 0;cursor:pointer;list-style:none;min-height:44px}
+summary::after{content:"+";float:right;color:var(--coral);font-size:26px}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:#4c655f;font-weight:600;line-height:1.6}
+footer{background:var(--teal);color:#fff;border-radius:60px 60px 0 0;padding:70px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
+footer h2{font-size:clamp(38px,6vw,66px);line-height:1}footer h2 span{color:var(--butter)}
+footer p{color:#cfe6df;font-weight:700;margin:16px auto 28px;max-width:520px;line-height:1.6}
+.foot-links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-top:44px;font-weight:800;color:#cfe6df}
+.foot-links a{padding:10px 4px}
+#toast{position:fixed;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));left:50%;transform:translate(-50%,140px);background:var(--teal);color:#fff;padding:16px 28px;border-radius:999px;font-weight:900;z-index:99;transition:.4s cubic-bezier(.2,1.4,.4,1);box-shadow:0 18px 40px rgba(0,0,0,.3);width:max-content;max-width:92vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+.rv{transform:translateY(24px) rotate(1deg);transition:.7s cubic-bezier(.2,1,.3,1)}
+.rv.in{transform:none}
+@media(max-width:860px){.links{display:none}.b1{left:-6px}.b2{right:-6px}.badge{padding:9px 12px;font-size:14px}
+.prod{grid-template-columns:1fr;gap:24px}.prod:nth-child(even) .p-img{order:0}.p-img img{height:280px}
+.calc{grid-template-columns:1fr;padding:36px 26px;border-radius:40px 40px 40px 8px}
+.bubbles{grid-template-columns:1fr}.bubble:nth-child(2){transform:rotate(1.5deg)}
+section{padding:64px 0}.ball{left:2%}.switch button{padding:12px 22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<nav><a class="logo" href="#">PAW<span>HAUS</span> 🐾</a>
+<div class="links"><a href="#shop">Shop</a><a href="#calc">Portion Guide</a><a href="#love">Pet Parents</a><a href="#faq">FAQ</a></div>
+<button class="bag" id="bagBtn">Bag<b id="count">0</b></button></nav>
+
+<header class="hero">
+<div class="paws" id="paws"></div>
+<span class="kicker">★ Vet-approved · Made fresh in small batches</span>
+<h1>HAPPY PETS<br><span class="outline">START WITH</span><br><span class="hl">GOOD FOOD</span></h1>
+<div class="arch-zone">
+<div class="arch"><img id="heroImg" src="assets/img1.jpg" alt="Happy golden retriever smiling at the camera"></div>
+<div class="badge b1">100% Natural<small>no fillers, no nasties</small></div>
+<div class="badge b2"><span class="stars">★★★★★</span><small>12,400+ happy pet parents</small></div>
+</div>
+<div class="ball" aria-hidden="true"></div>
+<div class="hero-cta"><a class="btn" href="#shop">Shop bestsellers ↓</a><a class="btn alt" href="#calc">Find their portion</a></div>
+</header>
+
+<div class="mqwrap"><div class="marquee"><div id="mq"></div></div></div>
+
+<section id="shop"><div class="wrap">
+<div class="sec-head rv"><h2 id="shopTitle">For good dogs only 🐶</h2><p>Real meat first, crunchy veggies, zero mystery ingredients. Pick your buddy — the whole shop changes for them.</p></div>
+<div class="switch"><button id="dogBtn" class="on">🐶 Dogs</button><button id="catBtn">🐱 Cats</button></div>
+<div id="products"></div>
+</div></section>
+
+<section id="calc" style="padding-top:0"><div class="wrap">
+<div class="calc rv">
+<div><h2>How much should <span>they</span> eat?</h2>
+<p>Slide to your pet's weight and we'll work out the perfect daily bowl — no guesswork, no overfeeding.</p>
+<label for="weight">Pet weight: <span id="wVal">10 kg</span></label>
+<input type="range" id="weight" min="1" max="45" value="10">
+<label>Life stage</label>
+<div class="switch"><button class="age on" data-m="1">Adult</button><button class="age" data-m="1.6">Puppy / Kitten</button><button class="age" data-m="0.8">Senior</button></div>
+</div>
+<div class="result"><small style="font-weight:900;color:#7a918a">DAILY PORTION</small><div class="big" id="grams">220g</div><p id="cups">≈ 2 cups, split into 2 meals</p><button class="add" style="margin-top:18px" onclick="addToBag('PAWHAUS Daily Bowl Plan')">Start their plan — Rs 4,999/mo</button></div>
+</div></div></section>
+
+<section id="love" style="padding-top:10px"><div class="wrap">
+<div class="sec-head rv"><h2>Pet parents talk 💬</h2><p>Real words from the humans who do the feeding (and the belly rubs).</p></div>
+<div class="bubbles">
+<div class="bubble rv"><div class="stars">★★★★★</div><p>"Bruno used to leave half his bowl. Now he sits by the cupboard at 7am sharp, staring at the PAWHAUS bag."</p><b>Ayesha K.</b><small>Bruno · Golden Retriever, Lahore</small></div>
+<div class="bubble rv"><div class="stars">★★★★★</div><p>"My cat rejects everything. Everything. She finished the salmon recipe in one sitting and asked for more."</p><b>Daniyal R.</b><small>Mochi · Persian Cat, Karachi</small></div>
+<div class="bubble rv"><div class="stars">★★★★★</div><p>"Coat is shinier, energy is up, and the portion guide finally stopped us overfeeding. Worth every rupee."</p><b>Fatima S.</b><small>Simba · Indie Mix, Islamabad</small></div>
+</div></div></section>
+
+<section id="faq" style="padding-top:10px"><div class="wrap">
+<div class="sec-head rv"><h2>Good questions 🦴</h2></div>
+<div class="faq">
+<details><summary>Is PAWHAUS suitable for puppies and kittens?</summary><p>Yes — our Puppy &amp; Kitten recipes are balanced for growth with extra DHA, calcium and protein. Use the portion guide above with the Puppy / Kitten setting.</p></details>
+<details><summary>How fast is delivery?</summary><p>Orders placed before 4pm ship the same day. Lahore, Karachi and Islamabad arrive in 1–2 days; other cities in 2–4 days. Free delivery on orders over Rs 3,000.</p></details>
+<details><summary>What if my pet doesn't like it?</summary><p>Every first bag comes with our Empty-Bowl Promise: if they don't love it within 14 days, we refund you in full — no return shipping, no fuss.</p></details>
+<details><summary>How do I switch from their old food?</summary><p>Mix 25% PAWHAUS on days 1–2, 50% on days 3–4, 75% on days 5–6, then 100%. A slow switch keeps tummies happy.</p></details>
+</div></div></section>
+
+<footer><div class="wrap">
+<h2>Ready for the<br><span>happy dance?</span> 🐾</h2>
+<p>Join 12,400+ pet parents feeding fresher. First order gets 20% off with code <b style="color:#ffc94d">GOODBOY20</b>.</p>
+<a class="btn" href="#shop" style="background:var(--coral);box-shadow:0 6px 0 var(--butter)">Shop now ↑</a>
+<div class="foot-links"><a href="#shop">Shop</a><a href="#calc">Portion Guide</a><a href="#love">Reviews</a><a href="#faq">FAQ</a><span>© PAWHAUS</span></div>
+</div></footer>
+
+<div id="toast"></div>
+<script>
+var DATA={
+dog:{title:"For good dogs only 🐶",img:"assets/img1.jpg",alt:"Happy golden retriever smiling at the camera",items:[
+{img:"assets/img2.jpg",tag:"Bestseller",name:"Chicken & Sweet Potato Feast",desc:"Slow-cooked chicken, sweet potato and peas in a crunchy-soft kibble dogs lose their minds over. Grain-free and gentle on sensitive tummies.",chips:["62% real chicken","Grain-free","Shiny coat"],price:"Rs 3,499",old:"Rs 4,299"},
+{img:"assets/img3.jpg",tag:"High energy",name:"Trail Mix Energy Bites",desc:"Protein-packed bites for active dogs who run, fetch and repeat. Perfect as training rewards or a post-park refuel.",chips:["28% protein","Training size","No added sugar"],price:"Rs 1,299",old:"Rs 1,699"}]},
+cat:{title:"For fabulous felines 🐱",img:"assets/img4.jpg",alt:"Fluffy cat with blue eyes looking at the camera",items:[
+{img:"assets/img4.jpg",tag:"Bestseller",name:"Salmon & Pumpkin Pâté",desc:"Silky salmon pâté with pumpkin for digestion and omega-3s for that show-cat shine. Even the pickiest cats approve.",chips:["70% salmon","Omega-3 rich","Hairball care"],price:"Rs 2,899",old:"Rs 3,599"},
+{img:"assets/img2.jpg",tag:"Indoor cats",name:"Indoor Cat Crunch",desc:"A lighter crunch made for indoor royalty — helps control weight and hairballs while keeping them playful.",chips:["Weight care","Hairball control","Taurine +"],price:"Rs 2,499",old:"Rs 2,999"}]}};
+var pet="dog",bag=0,first=true;
+function render(){
+ var d=DATA[pet];
+ document.getElementById("shopTitle").textContent=d.title;
+ var hi=document.getElementById("heroImg");
+ if(first){first=false}else{hi.style.opacity=0;setTimeout(function(){hi.src=d.img;hi.alt=d.alt;hi.onload=function(){hi.style.opacity=1};setTimeout(function(){hi.style.opacity=1},400)},220)}
+ document.getElementById("products").innerHTML=d.items.map(function(p,i){
+  return '<article class="prod"><div class="p-img"><span class="tag">'+p.tag+'</span><img src="'+p.img+'" alt="'+p.name+'"></div>'+
+  '<div class="p-txt"><div class="num">0'+(i+1)+'</div><h3>'+p.name+'</h3><p>'+p.desc+'</p>'+
+  '<div class="chips">'+p.chips.map(function(c){return "<span>"+c+"</span>"}).join("")+'</div>'+
+  '<div class="price-row"><span class="price">'+p.price+' <s>'+p.old+'</s></span>'+
+  '<button class="add" onclick="addToBag(\''+p.name+'\')">Add to bag 🛍️</button></div></div></article>'}).join("");
+ document.getElementById("dogBtn").classList.toggle("on",pet==="dog");
+ document.getElementById("catBtn").classList.toggle("on",pet==="cat");
+}
+document.getElementById("dogBtn").onclick=function(){pet="dog";render();toast("🐶 Dog mode on!")};
+document.getElementById("catBtn").onclick=function(){pet="cat";render();toast("🐱 Cat mode on!")};
+function addToBag(name){bag++;document.getElementById("count").textContent=bag;toast("✓ "+name+" added to your bag ("+bag+")")}
+document.getElementById("bagBtn").onclick=function(){toast(bag?("🛍️ "+bag+" item(s) in your bag — checkout coming right up!"):"Your bag is empty — your pet is judging you 👀")};
+var toastT;function toast(m){var t=document.getElementById("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove("show")},2800)}
+var mult=1;
+function calc(){var w=+document.getElementById("weight").value;document.getElementById("wVal").textContent=w+" kg";
+ var g=Math.round((w*22)*mult/5)*5;document.getElementById("grams").textContent=g+"g";
+ var cups=(g/110);document.getElementById("cups").textContent="≈ "+cups.toFixed(1).replace(".0","")+" cups, split into "+(mult>1?"3":"2")+" meals";}
+document.getElementById("weight").oninput=calc;
+document.querySelectorAll(".age").forEach(function(b){b.onclick=function(){document.querySelectorAll(".age").forEach(function(x){x.classList.remove("on")});b.classList.add("on");mult=+b.dataset.m;calc()}});
+calc();
+var mq="FREE DELIVERY OVER RS 3,000 🐾 100% NATURAL 🐾 VET APPROVED 🐾 EMPTY-BOWL PROMISE 🐾 MADE FRESH WEEKLY 🐾 ";
+document.getElementById("mq").textContent=mq+mq;
+var paws=document.getElementById("paws");
+for(var i=0;i<9;i++){var s=document.createElement("span");s.className="paw";s.textContent="🐾";
+ s.style.left=(3+i*10)+"%";s.style.top=(80-(i%2)*7)+"%";s.style.setProperty("--r",(i%2?24:-24)+"deg");
+ s.style.animationDelay=(i*0.55)+"s";paws.appendChild(s)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("in")})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")})},2200);
+render();
+</script></body></html>
